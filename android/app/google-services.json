@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "474748216394",
+    "project_id": "brochat-c6a9b",
+    "storage_bucket": "brochat-c6a9b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:474748216394:android:6623e82152ee844485b2b3",
+        "android_client_info": {
+          "package_name": "com.example.panda_chat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "474748216394-0n5052lf8ljujp47aot3ak1q01ea6i59.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.panda_chat",
+            "certificate_hash": "ed00632c6d6f49fe43004a2741bc606ed2242ea2"
+          }
+        },
+        {
+          "client_id": "474748216394-6f5cq44hbd45ohfk2qhkeu46emuhfve9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcEO-FE2Y8ZLcxbEq5pbVH_xGfScOr0Hw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "474748216394-6f5cq44hbd45ohfk2qhkeu46emuhfve9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "474748216394-94184o2h0m780p5u64idoj2vmu996tt0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.pandaChat"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
